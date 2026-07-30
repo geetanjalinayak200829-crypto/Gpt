@@ -1,0 +1,44 @@
+<html>
+<head>
+<title>Registration Form</title>
+<center>
+<script>
+function passvalues()
+{
+var name = document.getElementById("name").value;
+var email = document.getElementById("email").value;
+
+var address = document.getElementById("address").value;
+localStorage.setItem("name",name);
+localStorage.setItem("email",email);
+
+localStorage.setItem("address",address);
+return;
+
+}
+</script>
+</head>
+<body bgcolor="orange">
+<h1><u><mark>Registrtion Form</mark></h1></u><br>
+<form action="Details.html">
+<fieldest>
+
+<label><font size="5"> Name</font></label>
+<input type="text" id="name"/><br><br><br>
+
+<labe><font size="5">Email</font></label>
+<input type="email" id="email"/><br><br><br>
+
+
+<label><font size="5">Address</font></label>
+<input type="address" id="address"/><br><br><br>
+<input type="submit" value="submit" onclick="passvalues()"style="background-color:lightblue;border-radius:6px":/>
+<input type="Reset" value="clear" onclick="passvalues()"style="background-color:lightblue;border-radius:6px":/>
+</center>
+</fieldest>
+</form>
+</body>
+</html>
+
+
+
